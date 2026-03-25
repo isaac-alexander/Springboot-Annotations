@@ -1,0 +1,7 @@
+. @Scope annotation is used to define a scope of the bean
+
+. We use @Scope to define the scope of a @Component class or a @Bean definition.
+
+. Singleton: Only one instance of the bean is created and shared across the entire application. This is the default scope.
+
+. Prototype: a new instance of the bean is created every time it is requested

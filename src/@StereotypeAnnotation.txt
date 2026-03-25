@@ -1,0 +1,11 @@
+1. These annotations are used to create Spring beans automatically in the application context(Spring IoC container)
+
+2. The main stereotype annotation is @Component
+
+3. By using this annotation, Spring provides more Stereotype meta annotations such as @Service, @Repository and @Controller
+
+4. @Service annotation is used to create Spring beans at the Service layer
+
+5. @Repository is used to create Spring beans for the repositories at the DAO layer
+
+6. @Controller is used to create Spring beans at the controller layer

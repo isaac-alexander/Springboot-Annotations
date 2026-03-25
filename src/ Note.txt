@@ -1,0 +1,30 @@
+New Spring MVC Request Annotations
+Typically, if we want to implement the URL handler using traditional @RequestMapping annotation, it would have been something like this:
+
+    @RequestMapping(value = "/get/{id}", method = RequestMethod.GET)
+
+The new approach makes it possible to shorten this simply to:
+
+    @GetMapping("/get/{id}")
+
+Spring currently supports five types of inbuilt annotations for handling different types of incoming HTTP request methods which are GET, POST, PUT, DELETE, and PATCH. These annotations are:
+
+1. @GetMapping - shortcut for @RequestMapping(method = RequestMethod.GET)
+2. @PostMapping - shortcut for @RequestMapping(method = RequestMethod.POST)
+3. @PutMapping - shortcut for @RequestMapping(method = RequestMethod.PUT)
+4. @DeleteMapping - shortcut for @RequestMapping(method =RequestMethod.DELETE)
+5. @PatchMapping - shortcut for @RequestMapping(method = RequestMethod.PATCH)
+
+From the naming convention, we can see that each annotation is meant to handle the respective incoming request method type, i.e. @GetMapping is used to handle the GET type of request method, @PostMapping is used to handle the POST type of request method, etc.
+
+For example, if we’ll look at the source code of the @GetMapping annotation, we can see that it’s already annotated with RequestMethod.GET in the following way:
+
+    @Target({ java.lang.annotation.ElementType.METHOD })
+    @Retention(RetentionPolicy.RUNTIME)
+    @Documented
+    @RequestMapping(method = { RequestMethod.GET })
+    public @interface GetMapping {
+        // abstract codes
+    }
+
+All the other annotations are created in the same way, i.e. @PostMapping is annotated with RequestMethod.POST, @PutMapping is annotated with RequestMethod.PUT, etc.
