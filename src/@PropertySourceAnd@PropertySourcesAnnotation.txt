@@ -1,0 +1,9 @@
+. Spring @PropertySource annotation is used to provide properties file to Spring Environment.
+
+. Spring @PropertySources annotation is used to provide multiple properties files to Spring Environment.
+
+. These annotations are used with @Configuration classes.
+
+. Spring @PropertySource annotation is repeatable, means you can have multiple PropertySource n a Configuration class.
+
+. We can use @Value annotation and Environment class to read Property file
