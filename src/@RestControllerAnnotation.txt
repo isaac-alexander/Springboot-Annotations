@@ -1,0 +1,5 @@
+1. In order to develop RESTFul web service using Spring MVC we need to use @Controller and @ResponseBody annotation.
+
+2. Spring 4.0 introduced @RestController, a specialized version of the @Controller which is a convenience annotation that does nothing more than adding the @Controller and @ResponseBody annotations.
+
+3. In order to create RESTFul web services using Spring MVC you need to annotate a Java class with @RestController annotation.
