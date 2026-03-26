@@ -1,0 +1,5 @@
+. Spring @Value annotation is used to assign default values to variables and method arguments.
+
+. @Value annotation is mostly used to get value for specific property key from the properties file
+
+. We can read spring environment variables as well as system variables using @Value annotation.
