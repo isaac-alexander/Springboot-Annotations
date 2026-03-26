@@ -1,0 +1,4 @@
+1. The DELETE HTTP method is used to delete the resource and @DeleteMapping annotation for mapping HTTP DELETE request onto specific handler methods.
+
+
+2. Specifically, @DeleteMapping is a composed annotation that acts as a shortcut for @RequestMapping(method=RequestMethod.DELETE)
