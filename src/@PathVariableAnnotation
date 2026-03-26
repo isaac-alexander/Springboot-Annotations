@@ -1,0 +1,1 @@
+1. @PathVariable annotation is used on a method argument to bind the value of a URI template variable to a method argument.
