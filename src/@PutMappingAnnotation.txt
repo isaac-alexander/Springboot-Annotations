@@ -1,0 +1,4 @@
+1. The PUT HTTP request is used to update the resources and @PutMapping annotation for mapping HTTP Put request onto specific handler methods.
+
+
+2. Specifically, @PutMapping is a composed annotation that acts as a shortcut for @RequestMapping(method=RequestMethod.PUT)
